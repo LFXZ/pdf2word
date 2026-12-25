@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+*.pyo
+sample/out/
+sample/batch/
+sample/compare/
+sample/compare2/
+*.docx
+.DS_Store
+Thumbs.db
+
+# 依赖个人教材、含本机路径的脚本（不随仓库分发）
+sample/probe_real.py
+sample/probe_bible.py
+sample/verify_real_pdf.py
+sample/verify_bible.py
+sample/mark_boxes.py
+sample/mark_watermark.py
