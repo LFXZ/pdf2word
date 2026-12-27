@@ -383,6 +383,6 @@ if __name__ == "__main__":
         import fitz  # noqa: F401
         from docx import Document  # noqa: F401
     except ImportError as e:
-        raise SystemExit(f"缺少依赖：{e}\n请使用 D:\\Software\\miniconda3\\envs\\cdga\\python.exe 运行，"
-                         f"并确认已安装 PyMuPDF 与 python-docx。")
+        raise SystemExit(f"缺少依赖：{e}\n请用已安装 PyMuPDF 与 python-docx 的 Python 运行："
+                         f"pip install pymupdf python-docx")
     App().mainloop()

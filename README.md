@@ -28,7 +28,7 @@
 
 ## 使用
 
-1. **图形界面**：双击 `启动图形界面.bat`（bat 默认指向 `D:\Software\miniconda3\envs\cdga\python.exe`，其他机器请改 bat 里的 Python 路径）
+1. **图形界面**：双击 `启动图形界面.bat`（bat 会自动找一个同时能导入 `fitz` 和 `docx` 的 Python：先看同目录的 `python_path.txt`，再看 PATH 里的 `python`/`pythonw`/`py`；找不到时把 Python 路径写进 `python_path.txt` 即可，该文件不随仓库提交）
 2. **拖拽批量**：把一个或多个 PDF 拖到 `命令行转换.bat` 上，结果输出到源 PDF 同目录
 3. **命令行**：
 

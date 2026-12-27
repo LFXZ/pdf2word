@@ -9,6 +9,9 @@ sample/compare2/
 .DS_Store
 Thumbs.db
 
+# 本机 Python 路径（由用户自行创建，不随仓库分发）
+python_path.txt
+
 # 依赖个人教材、含本机路径的脚本（不随仓库分发）
 sample/probe_real.py
 sample/probe_bible.py
